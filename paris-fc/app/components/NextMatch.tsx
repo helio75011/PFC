@@ -23,36 +23,36 @@ const upcomingMatches: Match[] = [
   {
     id: 1,
     homeTeam: 'Paris FC',
-    awayTeam: 'FC Metz',
-    homeTeamLogo: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"%3E%3Ccircle cx="50" cy="50" r="45" fill="%2300236e"/%3E%3Ctext x="50" y="65" font-size="48" font-weight="bold" text-anchor="middle" fill="white"%3EPFC%3C/text%3E%3C/svg%3E',
-    awayTeamLogo: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"%3E%3Ccircle cx="50" cy="50" r="45" fill="%23991b1b"/%3E%3Ctext x="50" y="65" font-size="32" font-weight="bold" text-anchor="middle" fill="white"%3EMETZ%3C/text%3E%3C/svg%3E',
+    awayTeam: 'OM',
+    homeTeamLogo: 'https://labs.google.com/pomelli_downloads/accounts/aH37EYcZ2CPboxLoItI_JW/resources/bRLWfcQgfa71jyJ7SQp_rf?authuser=0',
+    awayTeamLogo: 'https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_Olympique_de_Marseille.svg/langfr-250px-Logo_Olympique_de_Marseille.svg.png',
     date: '15 Février 2026',
     time: '20:00',
     stadium: 'Stade Charléty',
-    competition: 'Ligue 2',
+    competition: 'Ligue 1',
     isFeatured: true
   },
   {
     id: 2,
-    homeTeam: 'AC Ajaccio',
+    homeTeam: 'PSG',
     awayTeam: 'Paris FC',
-    homeTeamLogo: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"%3E%3Ccircle cx="50" cy="50" r="45" fill="%23dc2626"/%3E%3Ctext x="50" y="65" font-size="28" font-weight="bold" text-anchor="middle" fill="white"%3EACA%3C/text%3E%3C/svg%3E',
-    awayTeamLogo: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"%3E%3Ccircle cx="50" cy="50" r="45" fill="%2300236e"/%3E%3Ctext x="50" y="65" font-size="48" font-weight="bold" text-anchor="middle" fill="white"%3EPFC%3C/text%3E%3C/svg%3E',
+    homeTeamLogo: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR1pKgSs6sXCCUeKdgZYn5Hza7EsyYgtow7A&s',
+    awayTeamLogo: 'https://upload.wikimedia.org/wikipedia/fr/thumb/e/ef/Logo_Paris_FC_2024.svg/langfr-250px-Logo_Paris_FC_2024.svg.png',
     date: '22 Février 2026',
     time: '19:00',
-    stadium: 'Stade François Coty',
-    competition: 'Ligue 2'
+    stadium: 'Parc des Princes',
+    competition: 'Ligue 1'
   },
   {
     id: 3,
     homeTeam: 'Paris FC',
-    awayTeam: 'Rodez AF',
-    homeTeamLogo: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"%3E%3Ccircle cx="50" cy="50" r="45" fill="%2300236e"/%3E%3Ctext x="50" y="65" font-size="48" font-weight="bold" text-anchor="middle" fill="white"%3EPFC%3C/text%3E%3C/svg%3E',
-    awayTeamLogo: 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"%3E%3Ccircle cx="50" cy="50" r="45" fill="%23fbbf24"/%3E%3Ctext x="50" y="65" font-size="26" font-weight="bold" text-anchor="middle" fill="white"%3ERAF%3C/text%3E%3C/svg%3E',
+    awayTeam: 'OL',
+    homeTeamLogo: 'https://upload.wikimedia.org/wikipedia/fr/thumb/e/ef/Logo_Paris_FC_2024.svg/langfr-250px-Logo_Paris_FC_2024.svg.png',
+    awayTeamLogo: 'https://upload.wikimedia.org/wikipedia/fr/thumb/a/a5/Logo_Olympique_Lyonnais_-_2022.svg/langfr-250px-Logo_Olympique_Lyonnais_-_2022.svg.png',
     date: '1 Mars 2026',
     time: '15:00',
     stadium: 'Stade Charléty',
-    competition: 'Ligue 2'
+    competition: 'Ligue 1'
   }
 ];
 
@@ -147,16 +147,16 @@ export default function NextMatch() {
               <div className="grid grid-cols-3 gap-8 items-center">
                 {/* Équipe domicile */}
                 <div className="text-center">
-                  <div className="w-24 h-24 md:w-32 md:h-32 mx-auto mb-4 bg-white rounded-full p-4 shadow-lg">
+                  <div className="w-24 h-24 md:w-32 md:h-32 mx-auto mb-4 rounded-full p-4">
                     <img
                       src={featuredMatch.homeTeamLogo}
                       alt={featuredMatch.homeTeam}
                       className="w-full h-full object-contain"
                     />
                   </div>
-                  <h3 className="text-white text-xl md:text-2xl font-bold">
+                  {/* <h3 className="text-white text-xl md:text-2xl font-bold">
                     {featuredMatch.homeTeam}
-                  </h3>
+                  </h3> */}
                 </div>
 
                 {/* VS et infos */}
@@ -177,16 +177,16 @@ export default function NextMatch() {
 
                 {/* Équipe extérieur */}
                 <div className="text-center">
-                  <div className="w-24 h-24 md:w-32 md:h-32 mx-auto mb-4 bg-white rounded-full p-4 shadow-lg">
+                  <div className="w-24 h-24 md:w-32 md:h-32 mx-auto mb-4 rounded-full p-4">
                     <img
                       src={featuredMatch.awayTeamLogo}
                       alt={featuredMatch.awayTeam}
                       className="w-full h-full object-contain"
                     />
                   </div>
-                  <h3 className="text-white text-xl md:text-2xl font-bold">
+                  {/* <h3 className="text-white text-xl md:text-2xl font-bold">
                     {featuredMatch.awayTeam}
-                  </h3>
+                  </h3> */}
                 </div>
               </div>
 
